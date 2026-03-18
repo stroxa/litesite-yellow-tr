@@ -1,0 +1,32 @@
+{
+  "id": "iz12",
+  "name": "Adana Kebap (120 gr.)",
+  "url": "adana-kebap-120-gr",
+  "images": ["adana-kebap-120-gr.webp"],
+  "price": 350,
+  "weight": { "value": 120, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Adana'nın meşhur acılı kebabı, özel baharatlı kıyma karışımıyla 120 gr olarak hazırlanır. Izgarada pişirilir, yoğun aroması ve acı karakteriyle kebap tutkunlarının vazgeçilmez lezzetlerinden biridir.",
+  "metaDesc": "Adana'nın meşhur acılı kebabı, özel baharatlı kıyma karışımıyla 120 gr olarak hazırlanır. Izgarada pişirilir, yoğun aroması ve acı karakteriyle kebap tutkunları",
+  "keywords": "adana kebap, acılı kebap, kıyma kebap, ızgara kebap, güneydoğu kebap",
+  "longDesc": [
+    "120 gr acılı özel kıyma.",
+    "Yoğun baharat ve biber aroması.",
+    "Izgarada pişirilir.",
+    "Kıyma acı biber ve baharatlarla yoğrulur.",
+    "Şişe sarılarak ızgarada pişirilir.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "120 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

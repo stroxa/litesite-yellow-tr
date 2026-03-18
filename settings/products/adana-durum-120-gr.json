@@ -1,0 +1,24 @@
+{
+  "id": "iz1",
+  "name": "Adana Dürüm (120 gr.)",
+  "url": "adana-durum-120-gr",
+  "images": ["adana-durum-120-gr.webp"],
+  "price": 300,
+  "weight": { "value": 120, "unit": "g" },
+  "category": { "name": "Izgaralar", "url": "izgaralar" },
+  "shortDesc": "Acılı Adana kebap, 120 gr özel kıyma ile hazırlanır ve lavaşa sarılarak sunulur. Mevsim salatası ve turşu ile tamamlanan bu dürüm, baharatlı lezzet sevenler için ideal bir seçenektir.",
+  "metaDesc": "120 gr acılı Adana kebap, mevsim salata ve turşu ile dürüm halinde servis edilir.",
+  "keywords": "adana dürüm, acılı dürüm, kebap dürüm, lavaş dürüm, ızgara dürüm",
+  "longDesc": [
+    "120 gr acılı Adana kebap kullanılır.",
+    "Baharatlı ve yoğun aromalıdır.",
+    "Izgarada pişirilir, lavaş ile dürüm yapılır.",
+    "Kebap ızgarada pişirilir.",
+    "Salata ve turşu ile lavaşa sarılır.",
+    "Sıcak olarak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "120 g", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}

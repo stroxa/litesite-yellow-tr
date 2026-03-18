@@ -1,0 +1,24 @@
+{
+  "id": "iz2",
+  "name": "Urfa Dürüm (120 gr.)",
+  "url": "urfa-durum-120-gr",
+  "images": ["urfa-durum-120-gr.webp"],
+  "price": 300,
+  "weight": { "value": 120, "unit": "g" },
+  "category": { "name": "Izgaralar", "url": "izgaralar" },
+  "shortDesc": "Urfa kebap, acısız özel kıyma karışımıyla hazırlanır. 120 gr olarak ızgarada pişirilir ve lavaşa sarılarak sunulur. Daha yumuşak lezzet tercih edenler için ideal dürümdür.",
+  "metaDesc": "120 gr acısız Urfa kebap, mevsim salata ve turşu ile dürüm halinde servis edilir.",
+  "keywords": "urfa dürüm, acısız dürüm, kebap dürüm, lavaş dürüm, ızgara dürüm",
+  "longDesc": [
+    "120 gr acısız Urfa kebap kullanılır.",
+    "Daha hafif ve dengeli aromaya sahiptir.",
+    "Izgarada pişirilir, lavaş ile dürüm yapılır.",
+    "Kebap ızgarada pişirilir.",
+    "Salata ve turşu ile lavaşa sarılır.",
+    "Sıcak olarak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "120 g", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Hakkımızda | Izgaracı",
+  "description": "Izgaracı olarak közde pişen adana, urfa, tavuk sis ve ızgara köfte lezzetleriyle her gün taze ve doyurucu yemekler sunuyoruz. Hikayemizi ve felsefemizi keşfedin.",
+  "keywords": "izgaracı hakkında, adana kebap, urfa kebap, tavuk sis, ızgara köfte, geleneksel lezzet, taze malzeme",
+  "showOnHeaderMenu": true,
+  "priority": 0.7,
+  "partials": ["article-header", "page-image", "parts", "article-footer"],
+  "parts": [
+    {
+      "title": "Biz Kimiz",
+      "content": [
+        "Izgaracı, geleneksel tarifler ve taze malzemeleri bir araya getirerek ızgara ve kebap severlere eşsiz bir lezzet deneyimi sunmak amacıyla kuruldu.",
+        "Her gün közde pişirilen ürünlerimizle sofralarınıza lezzet ve kaliteyi taşıyoruz."
+      ]
+    },
+    {
+      "title": "Felsefemiz",
+      "content": [
+        "Taze, doğal ve kaliteli malzeme kullanımına inanıyoruz.",
+        "Adana, urfa, tavuk sis ve ızgara köftelerimizi geleneksel yöntemlerle hazırlıyor, endüstriyel üretimden uzak duruyoruz.",
+        "Lezzetten taviz vermeden doyurucu yemekler sunmak temel ilkemizdir."
+      ]
+    },
+    {
+      "title": "Menümüz",
+      "content": [
+        "Adana kebap, urfa kebap, tavuk sis, ızgara köfte ve ciğer sis gibi geleneksel ızgara çeşitlerinin yanı sıra serinletici içeceklerimizle zengin bir menü sunuyoruz.",
+        "Tüm ürünlerimiz günlük taze olarak közde hazırlanır."
+      ]
+    },
+    {
+      "title": "Sipariş",
+      "content": [
+        "WhatsApp üzerinden kolayca sipariş verebilirsiniz.",
+        "Yakın çevredeki siparişlerde teslimat ücretsizdir.",
+        "Soru ve görüşleriniz için siparis@izgaraci.com adresimizden bize ulaşabilirsiniz."
+      ]
+    }
+  ]
+}

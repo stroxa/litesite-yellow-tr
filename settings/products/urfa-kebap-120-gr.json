@@ -1,0 +1,32 @@
+{
+  "id": "iz11",
+  "name": "Urfa Kebap (120 gr.)",
+  "url": "urfa-kebap-120-gr",
+  "images": ["urfa-kebap-120-gr.webp"],
+  "price": 350,
+  "weight": { "value": 120, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Urfa mutfağının acısız ve dengeli lezzeti Urfa Kebap, özel kıyma karışımıyla 120 gr olarak hazırlanır. Izgarada pişirilir, yumuşak dokusu ve sade aromasıyla klasik kebap severler için ideal bir tercihtir.",
+  "metaDesc": "Urfa mutfağının acısız ve dengeli lezzeti Urfa Kebap, özel kıyma karışımıyla 120 gr olarak hazırlanır. Izgarada pişirilir, yumuşak dokusu ve sade aromasıyla kla",
+  "keywords": "urfa kebap, acısız kebap, kıyma kebap, ızgara kebap, geleneksel kebap",
+  "longDesc": [
+    "120 gr özel hazırlanmış kıyma.",
+    "Acısız ve sade baharat profili.",
+    "Izgarada pişirilir.",
+    "Kıyma özel oranlarla yoğrulur.",
+    "Şiş formu verilerek ızgaraya alınır.",
+    "Sıcak ve taze şekilde servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "120 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

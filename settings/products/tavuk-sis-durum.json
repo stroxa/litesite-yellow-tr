@@ -1,0 +1,24 @@
+{
+  "id": "iz5",
+  "name": "Tavuk Şiş Dürüm",
+  "url": "tavuk-sis-durum",
+  "images": ["tavuk-sis-durum.webp"],
+  "price": 280,
+  "weight": { "value": 180, "unit": "g" },
+  "category": { "name": "Izgaralar", "url": "izgaralar" },
+  "shortDesc": "Marine edilmiş tavuk şişler ızgarada pişirilir ve lavaşa sarılır. Hafif, dengeli ve lezzetli bir dürüm arayanlar için ideal bir alternatiftir.",
+  "metaDesc": "Izgara tavuk şiş, taze salata ile dürüm olarak servis edilir.",
+  "keywords": "tavuk şiş dürüm, ızgara tavuk dürüm, lavaş dürüm, şiş dürüm, tavuk dürüm",
+  "longDesc": [
+    "Marine edilmiş tavuk eti kullanılır.",
+    "Izgarada pişirilir.",
+    "Lavaş ekmeği ile dürüm yapılır.",
+    "Tavuklar şişe dizilerek ızgarada pişirilir.",
+    "Salata ile birlikte lavaşa sarılır.",
+    "Sıcak olarak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "180 g", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "i3",
+  "name": "Kola Zero (33 cl)",
+  "url": "kola-zero-33-cl",
+  "images": ["kola-zero-33-cl.webp"],
+  "price": 79.99,
+  "weight": { "value": 330, "unit": "ml" },
+  "category": { "name": "İçecekler", "url": "icecekler" },
+  "shortDesc": "Kola Zero, klasik kola tadını sıfır şekerle sunar. Kalori hassasiyeti olanlar için ideal tercihtir.",
+  "metaDesc": "33 cl kutu kola zero, şekersiz gazlı içecek, paketli ürün.",
+  "keywords": "kola zero, şekersiz kola, diyet içecek, sıfır şeker, meşrubat",
+  "longDesc": [
+    "33 cl kutu ambalaj.",
+    "Şeker içermez.",
+    "Paketli ürün.",
+    "Soğuk servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "330 ml", "type": "spec" }
+  ],
+  "aggregateRating": { "ratingValue": "5", "reviewCount": "3", "bestRating": "5", "worstRating": "1" }
+}

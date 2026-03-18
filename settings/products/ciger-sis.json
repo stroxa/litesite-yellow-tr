@@ -1,0 +1,32 @@
+{
+  "id": "iz13",
+  "name": "Ciğer Şiş",
+  "url": "ciger-sis",
+  "images": ["ciger-sis.webp"],
+  "price": 450,
+  "weight": { "value": 200, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Taze dana ciğerimiz özel baharatlarla marine edilerek ızgarada pişirilir. Sumaklı soğan salatası eşliğinde sunulur. Ciğer severlerin vazgeçilmez tercihi olan geleneksel lezzet.",
+  "metaDesc": "Taze dana ciğerimiz özel baharatlarla marine edilerek ızgarada pişirilir. Sumaklı soğan salatası eşliğinde sunulur. Ciğer severlerin vazgeçilmez tercihi olan ge",
+  "keywords": "ciğer şiş, ızgara ciğer, dana ciğer, ciğer kebap, geleneksel ciğer",
+  "longDesc": [
+    "Taze dana ciğer kullanılır.",
+    "Özel baharatlarla marine edilir.",
+    "Izgarada pişirilir.",
+    "Ciğer küp şeklinde kesilir.",
+    "Şişe dizilerek ızgarada pişirilir.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "200 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

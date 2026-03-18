@@ -1,0 +1,32 @@
+{
+  "id": "iz9",
+  "name": "Karışık Izgara Tavuk",
+  "url": "karisik-izgara-tavuk",
+  "images": ["karisik-izgara-tavuk.webp"],
+  "price": 599,
+  "weight": { "value": 500, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Zengin karışık ızgara tabağımız 500 gr tavuk kanat, şiş ve pirzoladan oluşur. Közlenmiş domates, biber ve pilav eşliğinde sunulur. Lavaş ekmek ile servis edilen doyurucu bir ziyafet.",
+  "metaDesc": "Zengin karışık ızgara tabağımız 500 gr tavuk kanat, şiş ve pirzoladan oluşur. Közlenmiş domates, biber ve pilav eşliğinde sunulur. Lavaş ekmek ile servis edilen",
+  "keywords": "karışık ızgara, tavuk ızgara, tavuk kanat, tavuk şiş, tavuk pirzola",
+  "longDesc": [
+    "Tavuk kanat, şiş ve pirzola içerir.",
+    "Toplam 500 gr tavuk eti kullanılır.",
+    "Közlenmiş sebzeler , pilav eşlik eder.",
+    "Tüm etler marine edilir.",
+    "Izgarada özenle pişirilir.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "500 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "iz15",
+  "name": "Izgara Tavuk",
+  "url": "izgara-tavuk",
+  "images": ["izgara-tavuk.webp"],
+  "price": 385,
+  "weight": { "value": 180, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Özenle marine edilmiş tavuklarımız, ızgarada mükemmel pişirilir. Yumuşacık dokusu ile altın sarısı patates ve taze garnitür eşliğinde sunulur. Hafif ve lezzetli bir seçenek arayanlar için ideal.",
+  "metaDesc": "Özenle marine edilmiş tavuklarımız, ızgarada mükemmel pişirilir. Yumuşacık dokusu ile altın sarısı patates ve taze garnitür eşliğinde sunulur. Hafif ve lezzetli",
+  "keywords": "ızgara tavuk, soslu tavuk, marine tavuk, sağlıklı tavuk, pişmiş tavuk",
+  "longDesc": [
+    "Taze tavuk kullanılır.",
+    "Özel marine sosu ile tatlandırılır.",
+    "Patates kızartması ve taze salata ile servis edilir.",
+    "Tavuk en az 2 saat marine edilir.",
+    "Orta ateşte her iki tarafı eşit pişirilir.",
+    "Servis öncesi dilimlenebilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "180 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

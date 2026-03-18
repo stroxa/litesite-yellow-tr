@@ -1,0 +1,7 @@
+{
+  "title": "Izgaracı | Gerçek Izgara Lezzetleri",
+  "description": "Izgaracı, közde pişen adana, urfa, tavuk sis ve ızgara köfte lezzetlerini kapınıza kadar ulaştırıyor.",
+  "keywords": "izgaracı, adana kebap, urfa kebap, tavuk sis, ızgara köfte, izgara tavuk, ciger sis, ızgara lezzetleri",
+  "priority": 1.0,
+  "partials": ["hero:headerHero", "product-cards"]
+}

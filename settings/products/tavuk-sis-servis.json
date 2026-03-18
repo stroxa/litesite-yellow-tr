@@ -1,0 +1,32 @@
+{
+  "id": "iz10",
+  "name": "Tavuk Şiş Servis",
+  "url": "tavuk-sis-servis",
+  "images": ["tavuk-sis-servis.webp"],
+  "price": 300,
+  "weight": { "value": 200, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Marine edilmiş tavuk şişlerimiz ızgarada mükemmel kıvamda pişirilir. Közlenmiş biber, domates ve taze maydanoz eşlik eder. Tereyağlı pilav ile birlikte sunulur.",
+  "metaDesc": "Marine edilmiş tavuk şişlerimiz ızgarada mükemmel kıvamda pişirilir. Közlenmiş biber, domates ve taze maydanoz eşlik eder. Tereyağlı pilav ile birlikte sunulur.",
+  "keywords": "tavuk şiş, ızgara şiş, marine tavuk, tavuk şiş porsiyon, tavuk şiş tabağı",
+  "longDesc": [
+    "Marine edilmiş tavuk şiş kullanılır.",
+    "Közlenmiş sebzeler eşlik eder.",
+    "Porsiyon olarak hazırlanır",
+    "Tavuk küp şeklinde kesilir ve marine edilir.",
+    "Şişe dizilerek ızgarada pişirilir.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "200 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

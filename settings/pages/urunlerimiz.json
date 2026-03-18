@@ -1,0 +1,31 @@
+{
+  "title": "Menümüz | Izgaracı",
+  "description": "Közde pişen adana, urfa, tavuk sis ve ızgara köfte çeşitlerimizi keşfedin. Tüm ürünlerimiz günlük taze hazırlanır.",
+  "keywords": "izgaracı menü, adana kebap, urfa kebap, tavuk sis, ızgara köfte, izgara tavuk, ciger sis, ızgara lezzetleri, içecekler",
+  "showOnHeaderMenu": true,
+  "priority": 0.7,
+  "partials": ["article-header", "page-image", "parts", "product-cards", "article-footer"],
+  "parts": [
+    {
+      "title": "Izgara Çeşitleri",
+      "content": [
+        "Izgaracı'da her ürün, günlük taze hazırlanan malzemelerle geleneksel yöntemlerle közde pişirilir.",
+        "Adana kebaptan urfa kebaba, tavuk sisten ciğer sise kadar geniş bir ızgara menüsü sunuyoruz."
+      ]
+    },
+    {
+      "title": "Kebaplar",
+      "content": [
+        "Geleneksel tariflerle hazırlanan ızgara köfte, tavuk sis ve karışık ızgara seçeneklerimiz her damağa hitap eder.",
+        "Tüm kebaplarımız günlük taze et ile hazırlanır."
+      ]
+    },
+    {
+      "title": "Sipariş Ver",
+      "content": [
+        "WhatsApp üzerinden kolayca sipariş verebilirsiniz.",
+        "Yakın çevredeki siparişlerde teslimat ücretsizdir."
+      ]
+    }
+  ]
+}

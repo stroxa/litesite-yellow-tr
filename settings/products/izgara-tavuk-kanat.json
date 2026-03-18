@@ -1,0 +1,32 @@
+{
+  "id": "iz8",
+  "name": "Izgara Tavuk Kanat",
+  "url": "izgara-tavuk-kanat",
+  "images": ["izgara-tavuk-kanat.webp"],
+  "price": 390,
+  "weight": { "value": 400, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Özel soslarla marine edilmiş 8 adet tavuk kanat ızgarada mükemmel pişirilir. Domates, biber ve soğan salatası eşlik eder. Lavaş ekmek ile birlikte sunulur.",
+  "metaDesc": "Özel soslarla marine edilmiş 8 adet tavuk kanat ızgarada mükemmel pişirilir. Domates, biber ve soğan salatası eşlik eder. Lavaş ekmek ile birlikte sunulur.",
+  "keywords": "tavuk kanat, ızgara kanat, marine kanat, pişmiş kanat, soslu kanat",
+  "longDesc": [
+    "8 adet tavuk kanat içerir.",
+    "Közlenmiş sebzeler eşlik eder.",
+    "Lavaş ekmek ile servis edilir.",
+    "Kanatlar en az 4 saat marine edilir.",
+    "Izgarada her iki tarafı pişirilir.",
+    "Sıcak servis edilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "400 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}

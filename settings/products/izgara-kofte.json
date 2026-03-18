@@ -1,0 +1,33 @@
+{
+  "id": "iz14",
+  "name": "Izgara Köfte",
+  "url": "izgara-kofte",
+  "images": ["izgara-kofte.webp"],
+  "price": 450,
+  "weight": { "value": 200, "unit": "g" },
+  "category": {
+    "name": "Izgaralar",
+    "url": "izgaralar"
+  },
+  "shortDesc": "Günlük taze kasap etinden özel baharat karışımıyla hazırlanan köftelerimiz, ızgarada ustalıkla pişirilir. Altın sarısı çıtır patates kızartması ve garnitür ile sunulur.",
+  "metaDesc": "Günlük taze kasap etinden özel baharat karışımıyla hazırlanan köftelerimiz, ızgarada ustalıkla pişirilir. Altın sarısı çıtır patates kızartması ve garnitür ile ",
+  "keywords": "ızgara köfte, el yapımı köfte, geleneksel köfte, et köfte, köfte",
+  "longDesc": [
+    "Günlük taze kasap etinden hazırlanır.",
+    "Özel baharat karışımı ile lezzetlendirilir.",
+    "ızgarada pişirilir, dışı çıtır içi yumuşak olur.",
+    "Çıtır patates kızartması ve taze salata ile servis edilir.",
+    "Izgarada yüksek ısıda pişirilir.",
+    "Standart olarak \"orta pişmiş\" hazırlanır; tercihinize göre pişirme derecesi ayarlanabilir.",
+    "Servis öncesi 2-3 dakika dinlendirilir."
+  ],
+  "otherDesc": [
+    { "name": "Net Miktar", "value": "200 g", "type": "spec" }
+  ],
+  "aggregateRating": {
+    "ratingValue": "5",
+    "reviewCount": "3",
+    "bestRating": "5",
+    "worstRating": "1"
+  }
+}
